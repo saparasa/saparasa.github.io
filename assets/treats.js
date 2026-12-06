@@ -1,0 +1,103 @@
+/* SAPARASA treats data.
+   To add a treat: copy one object, give it a new slug, then create
+   /treats/<slug>/index.html by copying any non-Grubi treat page and
+   changing data-treat to the new slug. Everything else updates itself. */
+window.SAPARASA_TREATS = [
+  {
+    slug: "kue-bangkit",
+    name: "Kue Bangkit",
+    origin: "Riau",
+    island: "Sumatra",
+    descriptor: "Sago cookies that melt in the mouth",
+    color: "#E8D29A",
+    ink: "#30241F",
+    taste: ["Sweet"],
+    texture: ["Melt-in-the-mouth"],
+    tasteNote: "Gently sweet, with coconut milk",
+    textureNote: "Crisp at first bite, then melts away",
+    status: "draft",
+    treat: "Made from toasted sago flour, coconut milk, egg and sugar. The dough is pressed with small flower or heart cutters and doubles in size in the oven. Each cookie is finished with a small red dot on top.",
+    place: "Kue Bangkit belongs to the Malay communities of Riau and the Riau Islands. It is often set out for guests when neighbours and relatives visit one another during Eid."
+  },
+  {
+    slug: "grubi",
+    name: "Grubi",
+    alt: "Carang Mas",
+    origin: "Magelang, Central Java",
+    island: "Java",
+    descriptor: "Crispy sweet potato nests",
+    color: "#E69A3C",
+    ink: "#30241F",
+    taste: ["Sweet"],
+    texture: ["Crunchy"],
+    tasteNote: "Sweet, deep palm sugar caramel",
+    textureNote: "Light, hollow and very crunchy",
+    status: "complete"
+  },
+  {
+    slug: "jaje-begina",
+    name: "Jaje Begina",
+    alt: "Jaja Gina",
+    origin: "Bali",
+    island: "Bali",
+    descriptor: "Crisp, puffed glutinous rice crackers",
+    color: "#D98E8E",
+    ink: "#30241F",
+    taste: ["Sweet-savoury"],
+    texture: ["Crunchy"],
+    tasteNote: "Sweet and savoury, with coconut oil",
+    textureNote: "Light and crisp",
+    status: "draft",
+    treat: "Glutinous rice is steamed twice, shaped into flat rounds, dried in the sun for about two days and then fried in coconut oil. A red circle in the centre is its most recognisable feature.",
+    place: "In Bali, Jaje Begina is traditionally made in the days before Galungan and Kuningan, and is kept crisp in a tightly closed container."
+  },
+  {
+    slug: "keminting",
+    name: "Keminting",
+    alt: "Wadai Keminting",
+    origin: "Samarinda, East Kalimantan",
+    island: "Kalimantan",
+    descriptor: "Candlenut-shaped palm sugar cookies",
+    color: "#9C4F2E",
+    ink: "#F7F2E9",
+    taste: ["Sweet"],
+    texture: ["Firm"],
+    tasteNote: "Palm sugar and coconut milk",
+    textureNote: "Firm outside, crumbles as you bite",
+    status: "draft",
+    treat: "Made from toasted tapioca flour, palm sugar, coconut milk and egg, moulded into small ovals and baked on a low heat. Its name comes from keminting, the Banjar word for candlenut, which it resembles.",
+    place: "A long-loved cookie of Samarinda on the Mahakam River, set out on tables for guests during Eid."
+  },
+  {
+    slug: "kacipo",
+    name: "Kacipo",
+    origin: "South Sulawesi",
+    island: "Sulawesi",
+    descriptor: "Little sesame-coated bites",
+    color: "#8C7B6A",
+    ink: "#F7F2E9",
+    taste: ["Nutty"],
+    texture: ["Crunchy"],
+    tasteNote: "Toasted sesame, lightly sweet",
+    textureNote: "Crunchy and dense",
+    status: "draft",
+    treat: "Small balls of wheat dough rolled in toasted sesame seeds and fried until golden. Getting every seed to stick takes patience.",
+    place: "Among Bugis and Makassar families in South Sulawesi, Kacipo is a familiar sight on the guest table during Massiara', the custom of visiting neighbours and relatives at Eid."
+  },
+  {
+    slug: "bagea-kenari",
+    name: "Bagea Kenari",
+    origin: "North Maluku",
+    island: "Maluku",
+    descriptor: "Sago and kenari nut cookies with spice",
+    color: "#6B3A4B",
+    ink: "#F7F2E9",
+    taste: ["Spiced"],
+    texture: ["Firm"],
+    tasteNote: "Cinnamon, clove and nutmeg",
+    textureNote: "Hard and dense, with crunchy nuts",
+    status: "draft",
+    treat: "Sago flour mixed with chopped kenari nuts, palm sugar and the spices of the Moluccas: cinnamon, clove and nutmeg. It is baked slowly until hard, and is good dipped in tea or coffee.",
+    place: "A well-known souvenir of Ternate in North Maluku, and found across eastern Indonesia."
+  }
+];
